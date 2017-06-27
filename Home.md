@@ -28,8 +28,14 @@ function anyFunction()
 }
 
 var myObject = anyFunction();
-myObject.setValue(1000);
+myObject.setValue(1000);//Updating value
 console.log( myObject.getValue() );//Outputs 1000
 ```
+# Content
+The user interaction part should look like the content as seen below by starting "**index.html**" in a web browser.
 
-STILL IN WORK(for longer)!!
+![ERROR: No image found!](https://github.com/Incrementis/Javascript-closures-fact-three-/blob/master/wiki_images/Figure1.jpg)
+
+The essential part of the program relevant to fact two is found in "**closures.js**".
+
+The colored areas in the heading "_Get Features_" are just for a better readability in the wiki and are not part of the content. To use the project just download the files and execute "index.html". Note that all files should be placed in the same folder so that the functionality of the code is guaranteed.
