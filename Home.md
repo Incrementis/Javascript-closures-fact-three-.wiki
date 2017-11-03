@@ -1,5 +1,9 @@
 # Welcome to the Javascript-closures-fact-three- wiki!
 
+<sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
+
+***
+
 Closures are not supported in all programming languages, but they are in Javascript. It seems to understand them, it is necessary to look at three facts about closures.
 
 This is the third one and the others can be found here:
